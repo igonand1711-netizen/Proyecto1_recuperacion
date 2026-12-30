@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparativa - Guía de países</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="pagina">
+  <header class="cabecera">
+    <img class="cabecera__logo" src="img/tierra.png" alt="Globo terráqueo con lupa" width="160" height="160">
+    <p class="cabecera__nombre">Guía de países</p>
+    <nav class="menu" aria-label="Principal"><ul class="menu__lista"><li><a class="menu__enlace" href="index.html">Inicio</a></li><li><a class="menu__enlace" href="catalogo.html">Catálogo</a></li><li><a class="menu__enlace menu__enlace--activo" href="comparativa.html" aria-current="page">Comparativa</a></li><li><a class="menu__enlace" href="propuesta.html">Proponer país</a></li></ul></nav>
+  </header>
+
+  <main class="contenido">
+    <h1>Comparativa de países</h1>
+    
+    <div class="tabla" tabindex="0" role="region" aria-label="Tabla comparativa">
+      <table class="tabla__datos">
+        <caption>Seis países en cuatro datos</caption>
+        <thead>
+          <tr>
+            <th scope="col">País</th>
+            <th scope="col">Capital</th>
+            <th scope="col">Región</th>
+            <th scope="col">Población (millones)</th>
+            <th scope="col">Superficie (km²)</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row">España</th>
+            <td>Madrid</td><td>Europa</td><td>49</td><td>505.992</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Francia</th>
+            <td>París</td><td>Europa</td><td>68</td><td>551.695</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Japón</th>
+            <td>Tokio</td><td>Asia</td><td>123</td><td>377.930</td>
+          </tr>
+
+          <tr><th scope="row">India</th>
+            <td>Nueva Delhi</td><td>Asia</td><td>1.417</td><td>3.287.590</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Canadá</th>
+            <td>Ottawa</td><td>América</td><td>41</td><td>9.984.670</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Ghana</th>
+            <td>Acra</td><td>África</td><td>33</td><td>238.533</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="pie"><p>Datos: <a class="enlace" href="https://restcountries.com">REST Countries</a></p></footer>
+</body>
+</html>
