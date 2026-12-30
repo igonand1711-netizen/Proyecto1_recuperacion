@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proponer país - Guía de países</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="pagina">
+  <header class="cabecera">
+    <img class="cabecera__logo" src="img/tierra.png" alt="Globo terráqueo con lupa" width="160" height="160">
+    <p class="cabecera__nombre">Guía de países</p>
+    <nav class="menu" aria-label="Principal"><ul class="menu__lista"><li><a class="menu__enlace" href="index.html">Inicio</a></li><li><a class="menu__enlace" href="catalogo.html">Catálogo</a></li><li><a class="menu__enlace" href="comparativa.html">Comparativa</a></li><li><a class="menu__enlace menu__enlace--activo" href="propuesta.html" aria-current="page">Proponer país</a></li></ul></nav>
+  </header>
+
+  <main class="contenido">
+    <h1>Propón un país</h1>
+    
+    <p>Todos los campos son obligatorios.</p>
+
+    <form class="formulario" action="#" method="get">
+      <p class="formulario__grupo"><label for="nombre">Nombre del país</label>
+      <input class="formulario__campo" id="nombre" name="nombre" type="text" required minlength="3"></p>
+
+      <p class="formulario__grupo"><label for="capital">Capital</label>
+      <input class="formulario__campo" id="capital" name="capital" type="text" required minlength="2"></p>
+
+      <p class="formulario__grupo"><label for="region">Región</label>
+      <select class="formulario__campo" id="region" name="region" required><option value="">Elige una</option><option>África</option><option>América</option><option>Asia</option><option>Europa</option><option>Oceanía</option></select></p>
+
+      <p class="formulario__grupo"><label for="poblacion">Población (habitantes)</label>
+      <input class="formulario__campo" id="poblacion" name="poblacion" type="number" min="1" step="1" required></p>
+      
+      <p class="formulario__grupo"><label for="superficie">Superficie (km²)</label>
+      <input class="formulario__campo" id="superficie" name="superficie" type="number" min="0.1" step="0.1" required></p>
+
+      <p class="formulario__grupo"><label for="codigo">Código de dos letras mayúsculas</label>
+      <input class="formulario__campo" id="codigo" name="codigo" type="text" pattern="[A-Z]{2}" maxlength="2" required></p>
+
+      <p class="formulario__grupo"><label for="bandera">Dirección de la imagen de la bandera</label>
+      <input class="formulario__campo" id="bandera" name="bandera" type="url" required></p>
+
+      <p class="formulario__grupo"><label for="correo">Tu correo</label>
+      <input class="formulario__campo" id="correo" name="correo" type="email" autocomplete="email" required></p>
+
+      <button class="formulario__boton" type="submit">Enviar propuesta</button>
+    </form>
+  </main>
+
+  <footer class="pie"><p>Datos: <a class="enlace" href="https://restcountries.com">REST Countries</a></p></footer>
+</body>
+</html>
