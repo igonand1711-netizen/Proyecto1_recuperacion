@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio - Guía de países</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="pagina">
+  <header class="cabecera">
+    <img class="cabecera__logo" src="img/tierra.png" alt="Globo terráqueo con lupa" width="160" height="160">
+    <p class="cabecera__nombre">Guía de países</p>
+    <nav class="menu" aria-label="Principal"><ul class="menu__lista"><li><a class="menu__enlace menu__enlace--activo" href="index.html" aria-current="page">Inicio</a></li><li><a class="menu__enlace" href="catalogo.html">Catálogo</a></li><li><a class="menu__enlace" href="comparativa.html">Comparativa</a></li><li><a class="menu__enlace" href="propuesta.html">Proponer país</a></li></ul></nav>
+  </header>
+
+  <main class="contenido">
+    <h1>Conoce 14 países</h1>
+
+    <p>Una guía con la capital, la población y la superficie de países de cuatro regiones. Los datos salen de la API REST Countries.</p>
+
+    <section aria-labelledby="dest">
+      <h2 id="dest">Destacados</h2>
+
+      <div class="rejilla">
+        
+        <article class="tarjeta">
+          <img class="tarjeta__bandera" src="img/espana.png" alt="Bandera de España" width="160" height="160">
+          <h3 class="tarjeta__titulo">España</h3>
+          <dl class="datos"><dt>Capital</dt><dd>Madrid</dd><dt>Población</dt><dd>49 millones</dd></dl>
+          <p><a class="enlace" href="fichas/espana.html">Ver ficha de España</a></p>
+        </article>
+
+        <article class="tarjeta">
+          <img class="tarjeta__bandera" src="img/japon.png" alt="Bandera de Japón" width="160" height="107">
+          <h3 class="tarjeta__titulo">Japón</h3>
+          <dl class="datos"><dt>Capital</dt><dd>Tokio</dd><dt>Población</dt><dd>123 millones</dd></dl>
+          <p><a class="enlace" href="fichas/japon.html">Ver ficha de Japón</a></p>
+        </article>
+
+        <article class="tarjeta">
+          <img class="tarjeta__bandera" src="img/ghana.png" alt="Bandera de Ghana" width="160" height="100">
+          <h3 class="tarjeta__titulo">Ghana</h3>
+          <dl class="datos"><dt>Capital</dt><dd>Acra</dd><dt>Población</dt><dd>33 millones</dd></dl>
+        </article>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="pie"><p>Datos: <a class="enlace" href="https://restcountries.com">REST Countries</a></p></footer>
+</body>
+</html>
